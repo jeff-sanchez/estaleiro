@@ -1,0 +1,36 @@
+name: Verificações
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  regras:
+    name: Regras de governança e testes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar dependências
+        run: pip install pytest pyyaml
+      - name: Testes
+        run: python -m pytest -q
+      - name: Regras do repositório (fontes, fichas, camada privada)
+        run: python -m scripts.verificar_repositorio
+
+  segredos:
+    name: Procura de segredos
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
