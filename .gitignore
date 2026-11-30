@@ -1,0 +1,22 @@
+# Camada privada: material pago e anotações pessoais. Nunca no Git.
+privado/
+
+# Segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Node
+node_modules/
+
+# Sistema
+.DS_Store
+Thumbs.db

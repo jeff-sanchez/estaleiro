@@ -1,0 +1,7 @@
+# O dono do produto é dono de todo o repositório.
+* @jeff-sanchez
+
+# Regras e pipeline: mudança sempre crítica.
+/GOVERNANCA.md @jeff-sanchez
+/.github/ @jeff-sanchez
+/conhecimento/fontes-aprovadas.yml @jeff-sanchez
