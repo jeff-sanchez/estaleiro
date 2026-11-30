@@ -1,0 +1,251 @@
+# Lista de fontes que os agentes podem consultar.
+# Só valem as de status "aprovada". Incluir fonte ou mudar classificação é mudança crítica (rótulo fonte-nova).
+# classificacao: Aberta (texto integral com atribuição) | Referência (só resumo próprio)
+# "Privada" nunca entra neste arquivo: material pago fica fora do repositório.
+# Proposta de 30/11/2026, aguardando decisão do dono do produto na Carta de Governança (Anexo A).
+
+fontes:
+  # Caderno 1 - Lean Six Sigma e estatística
+  - id: nist-sematech-handbook
+    caderno: lean-six-sigma
+    titulo: NIST/SEMATECH e-Handbook of Statistical Methods
+    classificacao: Aberta
+    licenca: Domínio público (governo dos EUA)
+    url: https://www.itl.nist.gov/div898/handbook/
+    status: pendente
+  - id: dod-cpi-lss-guidebook
+    caderno: lean-six-sigma
+    titulo: DoD Continuous Process Improvement / Lean Six Sigma Guidebook, rev. 1 (2008)
+    classificacao: Aberta
+    licenca: Domínio público (governo dos EUA)
+    url: https://dml.armywarcollege.edu/wp-content/uploads/2022/12/DOD-Continuous-Process-Improvement-Lean-Six-Sigma-2008-rev-1.pdf
+    status: pendente
+  - id: mit-ocw-16-660j
+    caderno: lean-six-sigma
+    titulo: MIT OpenCourseWare 16.660J, Introduction to Lean Six Sigma Methods (2012)
+    classificacao: Aberta
+    licenca: CC BY-NC-SA
+    observacao: Uso não comercial. Rever se o Estaleiro virar produto pago.
+    url: https://ocw.mit.edu/courses/16-660j-introduction-to-lean-six-sigma-methods-january-iap-2012/
+    status: pendente
+  - id: openstax-introductory-statistics-2e
+    caderno: lean-six-sigma
+    titulo: OpenStax, Introductory Statistics 2e
+    classificacao: Aberta
+    licenca: CC BY 4.0
+    url: https://openstax.org/books/introductory-statistics-2e/pages/1-introduction
+    status: pendente
+  - id: openstax-business-statistics-2e
+    caderno: lean-six-sigma
+    titulo: OpenStax, Introductory Business Statistics 2e
+    classificacao: Aberta
+    licenca: CC BY 4.0
+    url: https://openstax.org/books/introductory-business-statistics-2e/pages/1-introduction
+    status: pendente
+  - id: asq-cssgb-bok-2022
+    caderno: lean-six-sigma
+    titulo: ASQ, Certified Six Sigma Green Belt Body of Knowledge (2022)
+    classificacao: Referência
+    licenca: Protegido, leitura gratuita
+    observacao: Só como índice de tópicos.
+    url: https://asq.org/cert/resource/pdf/certification/2022-SSGB-BoK.pdf
+    status: pendente
+
+  # Caderno 2 - Gestão de projetos e PMP
+  - id: pmi-pmp-eco
+    caderno: projetos-pmp
+    titulo: PMI, PMP Examination Content Outline (exame a partir de julho de 2026)
+    classificacao: Referência
+    licenca: Protegido, download gratuito
+    url: https://www.pmi.org/certifications/project-management-pmp
+    status: pendente
+  - id: watt-project-management-2e
+    caderno: projetos-pmp
+    titulo: Adrienne Watt, Project Management 2e (BCcampus)
+    classificacao: Aberta
+    licenca: CC BY 4.0
+    url: https://opentextbc.ca/projectmanagement/
+    status: pendente
+  - id: gao-schedule-assessment-guide
+    caderno: projetos-pmp
+    titulo: GAO Schedule Assessment Guide (GAO-16-89G)
+    classificacao: Aberta
+    licenca: Domínio público (governo dos EUA)
+    url: https://www.gao.gov/products/gao-16-89g
+    status: pendente
+  - id: gao-cost-estimating-guide
+    caderno: projetos-pmp
+    titulo: GAO Cost Estimating and Assessment Guide (edição vigente)
+    classificacao: Aberta
+    licenca: Domínio público (governo dos EUA)
+    url: https://www.gao.gov/products/gao-20-195g
+    status: pendente
+  - id: nasa-se-handbook-rev2
+    caderno: projetos-pmp
+    titulo: NASA Systems Engineering Handbook (SP-2016-6105 Rev 2)
+    classificacao: Aberta
+    licenca: Obra do governo dos EUA, uso público
+    url: https://ntrs.nasa.gov/citations/20170001761
+    status: pendente
+
+  # Caderno 3 - Ágil, produto, backlog e UX
+  - id: scrum-guide-2020
+    caderno: agil-produto
+    titulo: Scrum Guide 2020
+    classificacao: Aberta
+    licenca: CC BY-SA 4.0
+    url: https://scrumguides.org/scrum-guide.html
+    status: pendente
+  - id: kanban-guide-2025
+    caderno: agil-produto
+    titulo: Kanban Guide (2025)
+    classificacao: Aberta
+    licenca: CC BY-SA 4.0
+    url: https://kanbanguides.org/the-kanban-guide/
+    status: pendente
+  - id: manifesto-agil
+    caderno: agil-produto
+    titulo: Manifesto Ágil e seus 12 princípios
+    classificacao: Aberta
+    licenca: Cópia livre com o aviso do site
+    url: https://agilemanifesto.org/
+    status: pendente
+  - id: govuk-service-manual
+    caderno: agil-produto
+    titulo: GOV.UK Service Manual
+    classificacao: Aberta
+    licenca: Open Government Licence v3.0
+    url: https://www.gov.uk/service-manual
+    status: pendente
+  - id: wcag-2-2
+    caderno: agil-produto
+    titulo: W3C, Web Content Accessibility Guidelines 2.2
+    classificacao: Aberta
+    licenca: Licença de documentos do W3C
+    url: https://www.w3.org/TR/WCAG22/
+    status: pendente
+  - id: frameworks-priorizacao
+    caderno: agil-produto
+    titulo: RICE, ICE, Kano, MoSCoW, WSJF e Custo do Atraso (textos originais)
+    classificacao: Referência
+    licenca: Protegido
+    observacao: Uma ficha por framework, com o link do texto original.
+    url: null
+    status: pendente
+  - id: nielsen-heuristicas
+    caderno: agil-produto
+    titulo: Nielsen, 10 heurísticas de usabilidade
+    classificacao: Referência
+    licenca: Protegido
+    url: https://www.nngroup.com/articles/ten-usability-heuristics/
+    status: pendente
+  - id: shape-up
+    caderno: agil-produto
+    titulo: Shape Up (Basecamp)
+    classificacao: Referência
+    licenca: Protegido, leitura gratuita
+    url: https://basecamp.com/shapeup
+    status: pendente
+
+  # Caderno 4 - Gestão de processos (BPM)
+  - id: mgi-guia-pratico-gestao-processos
+    caderno: processos-bpm
+    titulo: MGI, Guia Prático de Gestão de Processos (v1.1)
+    classificacao: Aberta
+    licenca: Publicação federal; licença do portal a conferir
+    url: https://www.gov.br/gestao/pt-br/acesso-a-informacao/estrategia-e-governanca/gestaodeprocessos/arquivos_pdf/guia-pratico-de-gestao-de-processos-1-1.pdf
+    status: pendente
+  - id: mgi-guia-pratico-governanca-processos
+    caderno: processos-bpm
+    titulo: MGI, Guia Prático de Governança de Processos (v1.1)
+    classificacao: Aberta
+    licenca: Publicação federal; licença do portal a conferir
+    url: https://www.gov.br/gestao/pt-br/acesso-a-informacao/estrategia-e-governanca/gestaodeprocessos/arquivos_pdf/guia-pratico-de-governanca-de-processos-1-1.pdf
+    status: pendente
+  - id: mpo-guia-metodologico-processos
+    caderno: processos-bpm
+    titulo: MPO, Guia Metodológico de Gestão de Processos (cadernos 1 a 4, nov/2024)
+    classificacao: Aberta
+    licenca: Publicação federal; licença do portal a conferir
+    url: https://www.gov.br/planejamento/pt-br/acesso-a-informacao/acoes-e-programas/governanca/gestao-estrategica/documentos/caderno-1-processos.pdf
+    status: pendente
+  - id: cgu-metodologia-processos
+    caderno: processos-bpm
+    titulo: CGU, Metodologia de Gestão de Processos (v1.1, abr/2026)
+    classificacao: Aberta
+    licenca: Publicação federal; licença do portal a conferir
+    url: https://basedeconhecimento.cgu.gov.br/bitstreams/9e6d8bcb-466d-4fb1-b076-fd6f3b9d05fd/download
+    status: pendente
+  - id: omg-bpmn-2-0-2
+    caderno: processos-bpm
+    titulo: OMG, Business Process Model and Notation 2.0.2
+    classificacao: Referência
+    licenca: Protegido, download gratuito
+    url: https://www.omg.org/spec/BPMN/2.0.2/
+    status: pendente
+
+  # Caderno 5 - Governança de IA, segurança e RAG
+  - id: nist-ai-rmf-1-0
+    caderno: governanca-ia
+    titulo: NIST AI Risk Management Framework 1.0 (AI 100-1)
+    classificacao: Aberta
+    licenca: Domínio público (governo dos EUA)
+    url: https://doi.org/10.6028/NIST.AI.100-1
+    status: pendente
+  - id: nist-ai-600-1
+    caderno: governanca-ia
+    titulo: NIST AI 600-1, Generative Artificial Intelligence Profile (jul/2024)
+    classificacao: Aberta
+    licenca: Domínio público (governo dos EUA)
+    url: https://doi.org/10.6028/NIST.AI.600-1
+    status: pendente
+  - id: owasp-llm-top-10
+    caderno: governanca-ia
+    titulo: OWASP Top 10 for LLM Applications
+    classificacao: Aberta
+    licenca: CC BY-SA 4.0
+    url: https://genai.owasp.org/llm-top-10/
+    status: pendente
+  - id: owasp-agentic-top-10-2026
+    caderno: governanca-ia
+    titulo: OWASP Top 10 for Agentic Applications 2026
+    classificacao: Aberta
+    licenca: CC BY-SA 4.0
+    url: https://genai.owasp.org/
+    status: pendente
+  - id: lgpd
+    caderno: governanca-ia
+    titulo: Lei Geral de Proteção de Dados (Lei 13.709/2018)
+    classificacao: Aberta
+    licenca: Texto de lei, sem proteção autoral
+    url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
+    status: pendente
+  - id: eu-ai-act
+    caderno: governanca-ia
+    titulo: Regulamento (UE) 2024/1689, EU AI Act
+    classificacao: Aberta
+    licenca: Reutilização autorizada pela UE
+    url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+    status: pendente
+  - id: pl-2338-2023
+    caderno: governanca-ia
+    titulo: PL 2338/2023, marco legal da IA (texto aprovado no Senado)
+    classificacao: Aberta
+    licenca: Texto legislativo
+    observacao: Acompanhar. Em análise na Câmara dos Deputados.
+    url: https://www25.senado.leg.br/web/atividade/materias/-/materia/157233
+    status: pendente
+  - id: github-spec-kit
+    caderno: governanca-ia
+    titulo: GitHub Spec Kit
+    classificacao: Aberta
+    licenca: MIT
+    url: https://github.com/github/spec-kit
+    status: pendente
+  - id: lewis-2020-rag
+    caderno: governanca-ia
+    titulo: Lewis et al. (2020), Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks
+    classificacao: Referência
+    licenca: Protegido (arXiv)
+    url: https://arxiv.org/abs/2005.11401
+    status: pendente
