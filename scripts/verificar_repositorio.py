@@ -63,7 +63,12 @@ def _cabecalho(texto: str) -> dict | None:
     return yaml.safe_load(texto[4:fim]) or {}
 
 
-def verificar_fichas(pasta: Path) -> list[str]:
+def verificar_fichas(pasta: Path, fontes_aprovadas: set[str] | None = None) -> list[str]:
+    """Confere o cabeçalho de cada ficha.
+
+    Se `fontes_aprovadas` for informado, cada id do campo `fonte`
+    (separados por vírgula) precisa estar nesse conjunto.
+    """
     erros: list[str] = []
     for ficha in sorted(pasta.glob("*.md")):
         if ficha.name.lower() == "readme.md":
@@ -75,6 +80,10 @@ def verificar_fichas(pasta: Path) -> list[str]:
         for campo in CAMPOS_FICHA:
             if not cab.get(campo):
                 erros.append(f"Ficha {ficha.name}: campo obrigatório ausente: {campo}")
+        if fontes_aprovadas is not None and cab.get("fonte"):
+            for fonte_id in (f.strip() for f in str(cab["fonte"]).split(",")):
+                if fonte_id and fonte_id not in fontes_aprovadas:
+                    erros.append(f"Ficha {ficha.name}: fonte fora da lista aprovada: {fonte_id}")
     return erros
 
 
@@ -85,10 +94,11 @@ def _arquivos_rastreados() -> list[str]:
 
 def main() -> int:
     dados = yaml.safe_load((RAIZ / "conhecimento" / "fontes-aprovadas.yml").read_text(encoding="utf-8"))
+    aprovadas = {f["id"] for f in (dados.get("fontes") or []) if f.get("status") == "aprovada"}
     erros = (
         verificar_fontes(dados)
         + verificar_privado(_arquivos_rastreados())
-        + verificar_fichas(RAIZ / "conhecimento" / "fichas")
+        + verificar_fichas(RAIZ / "conhecimento" / "fichas", aprovadas)
     )
     for e in erros:
         print(f"ERRO: {e}")
