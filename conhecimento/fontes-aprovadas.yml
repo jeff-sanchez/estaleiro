@@ -14,12 +14,21 @@ fontes:
     licenca: Domínio público (governo dos EUA)
     url: https://www.itl.nist.gov/div898/handbook/
     status: aprovada
-  - id: dod-cpi-lss-guidebook
+  - id: epa-guia-lean-six-sigma
     caderno: lean-six-sigma
-    titulo: DoD Continuous Process Improvement / Lean Six Sigma Guidebook, rev. 1 (2008)
+    titulo: EPA, The Environmental Professional's Guide to Lean and Six Sigma
     classificacao: Aberta
-    licenca: Domínio público (governo dos EUA)
-    url: https://dml.armywarcollege.edu/wp-content/uploads/2022/12/DOD-Continuous-Process-Improvement-Lean-Six-Sigma-2008-rev-1.pdf
+    licenca: Domínio público (obra do governo federal dos EUA, 17 U.S.C. 105)
+    observacao: PDF de 2009 no site oficial da EPA; a versão online da EPA é mantida atualizada. Substitui o guia do DoD (decisoes/0003).
+    url: https://www.epa.gov/sites/default/files/2013-10/documents/enviro-prof-guide-six-sigma.pdf
+    status: aprovada
+  - id: nrc-primer-lean-six-sigma
+    caderno: lean-six-sigma
+    titulo: NRC, Primer on Lean Six Sigma (NUREG/BR-0470, 2010)
+    classificacao: Aberta
+    licenca: Domínio público (obra do governo federal dos EUA, 17 U.S.C. 105)
+    observacao: O site da NRC bloqueia importação automática; leitura direta.
+    url: https://ww2.nrc.gov/docs/ML1007/ML100700106.pdf
     status: aprovada
   - id: mit-ocw-16-660j
     caderno: lean-six-sigma
