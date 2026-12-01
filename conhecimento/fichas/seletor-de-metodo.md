@@ -40,7 +40,7 @@ O agente registra por que o item furou a fila. Esses casos têm fichas próprias
 | Não sabemos o que gera satisfação | Que recurso o usuário espera, valoriza ou nem nota? | **Kano** (pesquisa com usuários) | (lote 3) |
 | Escolha técnica ou de arquitetura com prós e contras | Por que este caminho e não outro? | **Registro de decisão** | (lote 1) |
 | Processo existente com problema mensurável | Qual a causa e como manter a melhoria? | **DMAIC** | (lote 3) |
-| Vamos construir software | Como garantir que o código faz o combinado? | **Desenvolvimento guiado por especificação + TDD** | (lote 1) |
+| Vamos construir software | Como garantir que o código faz o combinado? | **Desenvolvimento guiado por especificação + TDD** | `desenvolvimento-guiado-por-especificacao.md` (TDD: lote 1) |
 
 ## Passo 3: checar o encaixe
 
