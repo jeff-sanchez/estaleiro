@@ -1,7 +1,7 @@
 # 0002. Aprovação das fontes e das fichas
 
 - **Data:** 30/11/2026
-- **Status:** Pendente (aguarda o dono do produto juntar o pedido de mudança)
+- **Status:** Aprovado (pedido #2 juntado pelo dono do produto em 30/11/2026)
 - **Ponto de controle:** 3, mudança crítica (rótulo `fonte-nova`)
 - **Quem decide:** Jefferson Sanchez, dono do produto
 
