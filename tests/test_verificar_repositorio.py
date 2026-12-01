@@ -124,3 +124,25 @@ def test_ficha_sem_revisao_falha(tmp_path: Path):
 def test_readme_da_pasta_de_fichas_e_ignorado(tmp_path: Path):
     (tmp_path / "README.md").write_text("# Como escrever uma ficha\n", encoding="utf-8")
     assert verificar_fichas(tmp_path) == []
+
+
+# Regra: toda fonte citada numa ficha precisa estar aprovada na lista.
+APROVADAS = {"frameworks-priorizacao", "nygard-2011-adr"}
+
+
+def test_ficha_com_fonte_aprovada_passa(tmp_path: Path):
+    (tmp_path / "rice.md").write_text(FICHA_OK, encoding="utf-8")
+    assert verificar_fichas(tmp_path, APROVADAS) == []
+
+
+def test_ficha_com_varias_fontes_aprovadas_passa(tmp_path: Path):
+    texto = FICHA_OK.replace("fonte: frameworks-priorizacao", "fonte: frameworks-priorizacao, nygard-2011-adr")
+    (tmp_path / "seletor.md").write_text(texto, encoding="utf-8")
+    assert verificar_fichas(tmp_path, APROVADAS) == []
+
+
+def test_ficha_com_fonte_fora_da_lista_falha(tmp_path: Path):
+    texto = FICHA_OK.replace("fonte: frameworks-priorizacao", "fonte: frameworks-priorizacao, livro-pago-qualquer")
+    (tmp_path / "x.md").write_text(texto, encoding="utf-8")
+    erros = verificar_fichas(tmp_path, APROVADAS)
+    assert any("livro-pago-qualquer" in e for e in erros)
