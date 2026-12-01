@@ -1,7 +1,7 @@
 # 0003. Troca do guia do Departamento de Defesa por guias da EPA e da NRC
 
 - **Data:** 01/12/2026
-- **Status:** Pendente (aguarda o dono do produto juntar o pedido de mudança)
+- **Status:** Aprovado (pedido #4 juntado pelo dono do produto em 01/12/2026)
 - **Ponto de controle:** 3, mudança crítica (rótulo `fonte-nova`)
 - **Quem decide:** Jefferson Sanchez, dono do produto
 
