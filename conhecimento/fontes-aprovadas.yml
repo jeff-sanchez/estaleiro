@@ -263,3 +263,27 @@ fontes:
     licenca: Protegido (arXiv)
     url: https://arxiv.org/abs/2005.11401
     status: aprovada
+
+  # Incluídas em 01/12/2026 para as fichas de TDD e de registro de decisão (decisoes/0004)
+  - id: nygard-2011-adr
+    caderno: agil-produto
+    titulo: Michael Nygard (2011), Documenting Architecture Decisions
+    classificacao: Aberta
+    licenca: CC0, domínio público (a Cognitect renunciou a todos os direitos)
+    url: https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions
+    status: aprovada
+  - id: fowler-tdd
+    caderno: agil-produto
+    titulo: Martin Fowler, Test Driven Development (bliki, atualizado em dez/2023)
+    classificacao: Referência
+    licenca: Protegido, leitura gratuita
+    url: https://martinfowler.com/bliki/TestDrivenDevelopment.html
+    status: aprovada
+  - id: beck-2002-tdd
+    caderno: agil-produto
+    titulo: "Kent Beck, Test-Driven Development: By Example (2002)"
+    classificacao: Referência
+    licenca: Protegido (livro)
+    observacao: Obra de origem do TDD. Só citação do nome e resumo próprio.
+    url: null
+    status: aprovada
