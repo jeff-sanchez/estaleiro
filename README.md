@@ -2,7 +2,7 @@
 
 **Fábrica governada de produtos digitais.** Um time de agentes de IA analisa, desenha, codifica, testa e revisa. Um humano, o dono do produto, decide tudo que é crítico. Cada decisão fica registrada com o porquê, as fontes usadas e a alternativa descartada.
 
-> Projeto de portfólio de [Jefferson Sanchez](https://github.com/jeff-sanchez), Product Manager. O foco não é só o código: é mostrar **como** um produto é decidido, governado e entregue com IA de forma segura e auditável.
+> Product Manager: [Jefferson Sanchez](https://github.com/jeff-sanchez). O foco não é só o código: é mostrar **como** um produto é decidido, governado e entregue com IA de forma segura e auditável.
 
 ## Por que existe
 
